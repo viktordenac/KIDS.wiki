@@ -24,47 +24,47 @@ Earn badges for contributions, fostering a sense of community and recognition.
 # Forum Etiquette
 To ensure a positive and enjoyable experience for all members, we encourage everyone to adhere to the following guidelines:
 
-##*  Respect:
+##  Respect:
 
-* * Treat fellow members with respect and courtesy.
-* * Avoid offensive language or behavior.
+* Treat fellow members with respect and courtesy.
+* Avoid offensive language or behavior.
 
-##* Relevance:
+## Relevance:
 
-* * Post content in the appropriate forums and subforums.
-* * Keep discussions on-topic and relevant to the forum's theme.
+* Post content in the appropriate forums and subforums.
+* Keep discussions on-topic and relevant to the forum's theme.
 
-##* Helpful Contributions:
+## Helpful Contributions:
 
-* * Contribute constructively to discussions.
-* * Share your knowledge and experience to help others.
+* Contribute constructively to discussions.
+* Share your knowledge and experience to help others.
 
-##* No Spam or Advertising:
+## No Spam or Advertising:
 
-* * Refrain from excessive self-promotion or spamming.
-* * Adhere to the forum's advertising rules.
+* Refrain from excessive self-promotion or spamming.
+* Adhere to the forum's advertising rules.
 
 # How to Get Started
 
 # 1. Registration:
-* * Create an account to unlock the full potential of the forum.
-* * Verify your email to access all features.
+* Create an account to unlock the full potential of the forum.
+* Verify your email to access all features.
 
 # 2. Profile Setup:
-* * Personalize your profile with a profile picture, signature, and other details.
-* * Introduce yourself in the designated section.
+* Personalize your profile with a profile picture, signature, and other details.
+* Introduce yourself in the designated section.
 
 # 3. Explore Forums:
-* * Browse through forums and subforums to find topics of interest.
-* * Use the search function to locate specific discussions.
+* Browse through forums and subforums to find topics of interest.
+* Use the search function to locate specific discussions.
 
 # 4. Participate:
-* * Join ongoing conversations or start your own thread.
-* * Engage with the community and build connections.
+* Join ongoing conversations or start your own thread.
+* Engage with the community and build connections.
 
 # 5. Stay Informed:
-* * Subscribe to forums or threads to receive updates on new posts.
-* * Check announcements and news for important updates.
+* Subscribe to forums or threads to receive updates on new posts.
+* Check announcements and news for important updates.
 
 # Conclusion
 CarEnthusiasts Forum is not just a community; it's a hub for sharing the passion that drives us. Join us in celebrating the world of automobiles, learning from each other, and forging lasting connections with like-minded individuals. Start your engines and embark on an exciting journey with CarEnthusiasts Forum!
