@@ -46,23 +46,23 @@ To ensure a positive and enjoyable experience for all members, we encourage ever
 
 # How to Get Started
 
-# 1. Registration:
+## 1. Registration:
 * Create an account to unlock the full potential of the forum.
 * Verify your email to access all features.
 
-# 2. Profile Setup:
+## 2. Profile Setup:
 * Personalize your profile with a profile picture, signature, and other details.
 * Introduce yourself in the designated section.
 
-# 3. Explore Forums:
+## 3. Explore Forums:
 * Browse through forums and subforums to find topics of interest.
 * Use the search function to locate specific discussions.
 
-# 4. Participate:
+## 4. Participate:
 * Join ongoing conversations or start your own thread.
 * Engage with the community and build connections.
 
-# 5. Stay Informed:
+## 5. Stay Informed:
 * Subscribe to forums or threads to receive updates on new posts.
 * Check announcements and news for important updates.
 
